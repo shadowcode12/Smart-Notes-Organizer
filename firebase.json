@@ -10,7 +10,10 @@
     {
       "source": "functions",
       "codebase": "default",
-      "ignore": ["node_modules", "*.log"]
+      "ignore": [
+        "node_modules",
+        "*.log"
+      ]
     }
   ],
   "hosting": {
@@ -18,7 +21,17 @@
     "ignore": [
       "firebase.json",
       "**/.*",
-      "**/node_modules/**"
+      "**/node_modules/**",
+      "backend/**",
+      "functions/**",
+      "tests/**",
+      "secrets/**",
+      "venv/**",
+      "**/*.bat",
+      "**/*.exe",
+      "**/*.ps1",
+      "*.rules",
+      "*.md"
     ],
     "headers": [
       {
