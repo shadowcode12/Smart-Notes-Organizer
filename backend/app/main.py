@@ -23,11 +23,15 @@ from firebase_admin import auth as firebase_auth
 from firebase_admin import credentials, firestore
 
 
-# Load backend/.env so the Firebase and B2 settings work with run-demo.bat.
+# Load project and backend environment files so run-demo.bat and direct backend
+# starts both receive the Firebase and B2 settings.
 try:
     from dotenv import load_dotenv
 
-    load_dotenv(Path(__file__).resolve().parents[1] / ".env")
+    backend_dir = Path(__file__).resolve().parents[1]
+    project_dir = backend_dir.parent
+    load_dotenv(backend_dir / ".env")
+    load_dotenv(project_dir / ".env")
 except ImportError:
     pass
 
