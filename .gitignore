@@ -1,4 +1,5 @@
 node_modules/
+secrets/
 
 # Local development and editor files
 .env
