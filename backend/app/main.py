@@ -48,7 +48,12 @@ if not firebase_admin._apps:
 app = FastAPI(title="SmartNotes Backend")
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:8080", "http://127.0.0.1:8080"],
+    allow_origins=[
+        "http://localhost:8080",
+        "http://127.0.0.1:8080",
+        "https://smartnotes-8f51d.web.app",
+        "https://smartnotes-8f51d.firebaseapp.com",
+    ],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
